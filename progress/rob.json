@@ -1356,5 +1356,91 @@
       "owned": true,
       "level": 0
     }
+  },
+  "s6": {
+    "421": {
+      "owned": false,
+      "level": 0
+    },
+    "422": {
+      "owned": false,
+      "level": 0
+    },
+    "423": {
+      "owned": false,
+      "level": 0
+    },
+    "424": {
+      "owned": false,
+      "level": 0
+    },
+    "425": {
+      "owned": false,
+      "level": 0
+    },
+    "426": {
+      "owned": false,
+      "level": 0
+    },
+    "427": {
+      "owned": false,
+      "level": 0
+    },
+    "428": {
+      "owned": false,
+      "level": 0
+    },
+    "429": {
+      "owned": false,
+      "level": 0
+    },
+    "430": {
+      "owned": false,
+      "level": 0
+    },
+    "431": {
+      "owned": false,
+      "level": 0
+    },
+    "432": {
+      "owned": false,
+      "level": 0
+    },
+    "433": {
+      "owned": false,
+      "level": 0
+    },
+    "434": {
+      "owned": false,
+      "level": 0
+    },
+    "435": {
+      "owned": true,
+      "level": 0
+    },
+    "436": {
+      "owned": false,
+      "level": 0
+    },
+    "437": {
+      "owned": false,
+      "level": 0
+    },
+    "438": {
+      "owned": false,
+      "level": 0
+    },
+    "439": {
+      "owned": false,
+      "level": 0
+    },
+    "440": {
+      "owned": false,
+      "level": 0
+    },
+    "441": {
+      "owned": false,
+      "level": 0
+    }
   }
 }
