@@ -1359,7 +1359,7 @@
   },
   "s6": {
     "421": {
-      "owned": false,
+      "owned": true,
       "level": 0
     },
     "422": {
@@ -1367,7 +1367,7 @@
       "level": 0
     },
     "423": {
-      "owned": false,
+      "owned": true,
       "level": 0
     },
     "424": {
