@@ -1451,8 +1451,8 @@
       "level": 5
     },
     "444": {
-      "owned": false,
-      "level": 0
+      "owned": true,
+      "level": 5
     },
     "445": {
       "owned": false,
