@@ -1444,10 +1444,10 @@
     },
     "442": {
       "owned": true,
-      "level": 0
+      "level": 5
     },
     "443": {
-      "owned": false,
+      "owned": true,
       "level": 0
     },
     "444": {
