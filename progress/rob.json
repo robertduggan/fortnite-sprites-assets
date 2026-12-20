@@ -1601,6 +1601,46 @@
     "481": {
       "owned": true,
       "level": 1
+    },
+    "482": {
+      "owned": false,
+      "level": 0
+    },
+    "483": {
+      "owned": false,
+      "level": 0
+    },
+    "484": {
+      "owned": false,
+      "level": 0
+    },
+    "485": {
+      "owned": true,
+      "level": 0
+    },
+    "486": {
+      "owned": false,
+      "level": 0
+    },
+    "487": {
+      "owned": false,
+      "level": 0
+    },
+    "488": {
+      "owned": false,
+      "level": 0
+    },
+    "489": {
+      "owned": false,
+      "level": 0
+    },
+    "490": {
+      "owned": false,
+      "level": 0
+    },
+    "491": {
+      "owned": false,
+      "level": 0
     }
   }
 }
