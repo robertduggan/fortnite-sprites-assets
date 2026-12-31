@@ -1687,7 +1687,7 @@
       "level": 0
     },
     "503": {
-      "owned": false,
+      "owned": true,
       "level": 0
     },
     "504": {
